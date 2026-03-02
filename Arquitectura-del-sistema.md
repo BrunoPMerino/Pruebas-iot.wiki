@@ -1,4 +1,4 @@
-# 🧠 Arquitectura del Sistema
+# Arquitectura del Sistema
 
 ## Enfoque General
 
@@ -14,9 +14,10 @@ El sistema se divide en tres capas principales: **Sensado, Procesamiento y Actua
 
 ---
 
-## 📦 Diagrama General de Bloques
+## Diagrama General de Bloques
 
-*(Aquí insertar el diagrama de bloques generado previamente)*
+![Diagrama de Bloques Hardware](https://raw.githubusercontent.com/BrunoPMerino/Pruebas-iot/Diagrama de bloques.png)
+https://bit.ly/3OHx0iM
 
 Estructura lógica:
 
@@ -24,7 +25,7 @@ Sensores → Arduino Uno → Evaluación del estado → Actuadores
 
 ---
 
-## 1️⃣ Capa de Sensado
+## 1 Capa de Sensado
 
 Esta capa se encarga de capturar las variables ambientales relevantes:
 
@@ -47,7 +48,7 @@ Cada sensor opera de manera independiente y entrega datos que posteriormente son
 
 ---
 
-## 2️⃣ Capa de Procesamiento
+## 2 Capa de Procesamiento
 
 El Arduino Uno centraliza el análisis del sistema.
 
@@ -68,7 +69,7 @@ Debido a su impacto directo en la salud respiratoria.
 
 ---
 
-## 3️⃣ Capa de Actuación
+## 3 Capa de Actuación
 
 Esta capa traduce el resultado del procesamiento en señales comprensibles para el usuario.
 
