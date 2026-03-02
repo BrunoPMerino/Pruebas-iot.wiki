@@ -73,11 +73,11 @@ Esta Wiki está organizada por etapas para documentar el diseño, implementació
 11. **Anexos (código, capturas, material adicional)**
 
 ---
-# 👥 Integrantes y Contribuciones
+# Integrantes y Contribuciones
 
 
 
-## 👤 Brainer Jiménez
+## Brainer Jiménez
 
 **Rol principal:** Diseño e integración de hardware.
 
