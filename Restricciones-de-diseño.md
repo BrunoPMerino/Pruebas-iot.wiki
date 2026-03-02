@@ -1,10 +1,10 @@
-# 🔒 Restricciones de Diseño
+# Restricciones de Diseño
 
 El desarrollo del sistema estuvo condicionado por múltiples restricciones técnicas, económicas y operativas. Estas influyeron directamente en la selección de componentes, arquitectura y alcance del prototipo.
 
 ---
 
-## 🔌 1️⃣ Restricción Energética
+## Restricción Energética
 
 El sistema requiere alimentación externa de 5V mediante conexión USB o adaptador DC.  
 
@@ -12,7 +12,7 @@ No se implementó un sistema autónomo con baterías debido al alcance del proye
 
 ---
 
-## ⏳ 2️⃣ Restricción Temporal
+## Restricción Temporal
 
 El proyecto debía desarrollarse dentro del calendario académico establecido.  
 
@@ -22,7 +22,7 @@ La planificación del diseño se ajustó a esta limitación.
 
 ---
 
-## 💰 3️⃣ Restricción Económica
+## Restricción Económica
 
 Aunque el reto define “bajo costo” como un sistema inferior a 100 USD, el equipo estableció una meta más exigente: mantener el costo total del prototipo por debajo de 50 USD.
 
@@ -35,7 +35,7 @@ Esta restricción influyó en:
 
 ---
 
-## 📐 4️⃣ Restricción de Espacio
+## Restricción de Espacio
 
 El montaje físico se realizó utilizando un Arduino Uno y una protoboard compacta.  
 
@@ -45,7 +45,7 @@ Una versión futura podría integrar los componentes en una placa personalizada.
 
 ---
 
-## 📡 5️⃣ Restricción Funcional del Reto
+## Restricción Funcional del Reto
 
 Según los lineamientos del proyecto:
 
@@ -57,7 +57,7 @@ Por esta razón, el sistema implementa alertas mediante LED RGB, buzzer y pantal
 
 ---
 
-## 🎯 Impacto de las Restricciones en el Diseño
+## Impacto de las Restricciones en el Diseño
 
 Estas limitaciones guiaron decisiones clave del proyecto:
 
