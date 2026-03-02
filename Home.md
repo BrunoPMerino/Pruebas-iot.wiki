@@ -69,7 +69,7 @@ Esta Wiki está organizada por etapas para documentar el diseño, implementació
 7. **Resultados y análisis**
 8. **Autoevaluación del protocolo de pruebas**
 9. **Conclusiones, retos y trabajo futuro**
-10. **Uso de Inteligencia Artificial (si aplica)**
+10. **Uso de Inteligencia Artificial **
 11. **Anexos (código, capturas, material adicional)**
 
 ---
