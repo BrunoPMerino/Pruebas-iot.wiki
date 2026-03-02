@@ -17,7 +17,7 @@ El sistema se divide en tres capas principales: **Sensado, Procesamiento y Actua
 ## Diagrama General de Bloques
 
 ![Diagrama de Bloques Hardware](https://raw.githubusercontent.com/BrunoPMerino/Pruebas-iot/main/Diagrama-de-bloques.png)
-[Descargar versión editable](https://github.com/BrunoPMerino/Pruebas-iot/blob/main/diagrama-bloques.drawio)
+
 
 Estructura lógica:
 
