@@ -1,6 +1,6 @@
-# 📊 Modelo de Fusión de Datos
+# Modelo de Fusión de Datos
 
-## 1️⃣ Enfoque General
+## Enfoque General
 
 En lugar de evaluar cada sensor de forma independiente, el sistema implementa un modelo de **fusión de datos ponderada**, que combina múltiples variables ambientales en un único índice compuesto de calidad del aire.
 
@@ -12,7 +12,7 @@ Este enfoque permite:
 
 ---
 
-## 2️⃣ Variables Consideradas
+## Variables Consideradas
 
 El modelo integra cuatro variables principales:
 
@@ -27,7 +27,7 @@ La presión atmosférica se registra, pero no se incluye directamente en el índ
 
 ---
 
-## 3️⃣ Asignación de Pesos
+## Asignación de Pesos
 
 Cada variable genera un valor parcial de riesgo (entre 0 y 1), el cual se multiplica por un peso específico.
 
@@ -42,7 +42,7 @@ La mayor ponderación se asigna a material particulado y gases debido a su relac
 
 ---
 
-## 4️⃣ Evaluación Parcial de Riesgo
+## Evaluación Parcial de Riesgo
 
 Cada variable se clasifica en tres niveles internos:
 
@@ -64,7 +64,7 @@ Ejemplo conceptual:
 
 ---
 
-## 5️⃣ Cálculo del Índice Compuesto
+## Cálculo del Índice Compuesto
 
 El índice final se calcula como:
 
@@ -78,7 +78,7 @@ El resultado es un valor continuo entre 0 y 1.
 
 ---
 
-## 6️⃣ Clasificación Final
+## Clasificación Final
 
 Con base en el valor obtenido:
 
@@ -94,7 +94,7 @@ Esta clasificación determina:
 
 ---
 
-## 7️⃣ Ventajas del Modelo Implementado
+## Ventajas del Modelo Implementado
 
 - Permite decisiones más robustas que un simple umbral individual.
 - Considera múltiples condiciones simultáneamente.
@@ -103,7 +103,7 @@ Esta clasificación determina:
 
 ---
 
-## 8️⃣ Limitaciones del Modelo
+## Limitaciones del Modelo
 
 - Los pesos fueron definidos con criterio técnico, pero no mediante calibración estadística avanzada.
 - El MQ135 proporciona estimaciones aproximadas y requiere calibración para mayor precisión.
@@ -113,7 +113,7 @@ Estas limitaciones pueden abordarse en futuras versiones del sistema.
 
 ---
 
-## 9️⃣ Justificación de Ingeniería
+## Justificación de Ingeniería
 
 La implementación de un modelo de fusión ponderada permite transformar un conjunto de mediciones independientes en un sistema de decisión integrado.
 
