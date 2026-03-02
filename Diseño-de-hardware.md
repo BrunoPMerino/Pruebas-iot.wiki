@@ -1,6 +1,6 @@
-# 🔌 Diseño de Hardware
+# Diseño de Hardware
 
-## 1️⃣ Descripción General
+## Descripción General
 
 El sistema fue implementado utilizando un **Arduino Uno** como unidad central de procesamiento, conectado a tres sensores ambientales y a un conjunto de actuadores para notificación local.
 
@@ -8,7 +8,7 @@ El diseño se realizó sobre protoboard, priorizando simplicidad, organización 
 
 ---
 
-## 2️⃣ Microcontrolador: Arduino Uno
+## Microcontrolador: Arduino Uno
 
 El Arduino Uno actúa como núcleo del sistema, encargándose de:
 
@@ -26,9 +26,9 @@ Se seleccionó esta plataforma por:
 
 ---
 
-## 3️⃣ Sensores Utilizados
+## Sensores Utilizados
 
-### 🔹 PMS5003 – Material Particulado
+### PMS5003 – Material Particulado
 
 - Comunicación: UART mediante SoftwareSerial.
 - Mide: PM1.0, PM2.5 y PM10.
@@ -39,7 +39,7 @@ El sistema valida las tramas recibidas para evitar errores de lectura.
 
 ---
 
-### 🔹 MQ135 – Gases
+### MQ135 – Gases
 
 - Tipo: Sensor analógico.
 - Conexión: Pin A0 del Arduino.
@@ -50,7 +50,7 @@ El valor analógico es convertido a voltaje y posteriormente estimado en ppm.
 
 ---
 
-### 🔹 BME280 – Temperatura, Humedad y Presión
+### BME280 – Temperatura, Humedad y Presión
 
 - Comunicación: I2C (SDA A4 / SCL A5).
 - Opera en bus compartido.
@@ -60,9 +60,9 @@ El uso de I2C permite reducir el número de cables y simplificar el montaje.
 
 ---
 
-## 4️⃣ Actuadores
+## Actuadores
 
-### 🔹 Pantalla LCD 16x2 (I2C)
+### Pantalla LCD 16x2 (I2C)
 
 - Comunicación: I2C compartido con BME280.
 - Muestra variables ambientales y estado del aire.
@@ -70,7 +70,7 @@ El uso de I2C permite reducir el número de cables y simplificar el montaje.
 
 ---
 
-### 🔹 LED RGB
+### LED RGB
 
 - Conexión: Pines PWM.
 - Permite representar visualmente el estado del aire:
@@ -82,7 +82,7 @@ Se asume configuración de cátodo común.
 
 ---
 
-### 🔹 Buzzer Activo
+###  Buzzer Activo
 
 - Conexión digital directa.
 - Genera:
@@ -92,7 +92,7 @@ Se asume configuración de cátodo común.
 
 ---
 
-## 5️⃣ Bus I2C Compartido
+##  Bus I2C Compartido
 
 El sistema utiliza un único bus I2C para:
 
@@ -105,7 +105,7 @@ Se fijó la velocidad del bus en 100 kHz para mayor estabilidad.
 
 ---
 
-## 6️⃣ Alimentación y Consideraciones Eléctricas
+##  Alimentación y Consideraciones Eléctricas
 
 - Fuente de alimentación: 5V vía USB.
 - Distribución común de GND.
@@ -114,7 +114,7 @@ Se fijó la velocidad del bus en 100 kHz para mayor estabilidad.
 
 ---
 
-## 7️⃣ Justificación del Diseño Físico
+##  Justificación del Diseño Físico
 
 El diseño sobre protoboard permitió:
 
