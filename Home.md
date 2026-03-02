@@ -76,6 +76,6 @@ Esta Wiki está organizada por etapas para documentar el diseño, implementació
 
 ## Evidencia
 
-- 🎥 Video demostrativo: **(pendiente de agregar enlace)**
-- 📷 Fotos del prototipo: **(pendiente de agregar)**
-- 📌 Repositorio (código fuente): ubicado en este mismo proyecto
+- Video demostrativo: https://youtu.be/zHWzqJutPME
+- Fotos del prototipo:
+- Repositorio (código fuente): ubicado en este mismo proyecto
