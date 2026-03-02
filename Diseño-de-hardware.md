@@ -188,3 +188,25 @@ Como mejora futura, el sistema podría migrarse a una PCB dedicada para:
 - Mejorar robustez mecánica.
 - Optimizar distribución eléctrica.
 - Reducir interferencias electromagnéticas.
+
+---
+
+## Referencias Técnicas (Datasheets)
+
+Las especificaciones técnicas presentadas en esta sección fueron consultadas a partir de los siguientes documentos:
+
+- **PMS5003 – Plantower Particulate Matter Sensor**  
+  Datasheet:  
+  https://es.scribd.com/document/365912000/Datasheet-Sensor-PMS5003
+
+- **MQ135 – Gas Sensor**  
+  Hoja de datos:  
+  https://www.alldatasheet.com/datasheet-pdf/view/1307647/WINSEN/MQ135.html
+
+- **BME280 – Bosch Environmental Sensor**  
+  Datasheet:  
+  https://www.alldatasheet.com/datasheet-pdf/view/1132060/BOSCH/BME280.html
+
+- **ATmega328P – Microcontrolador del Arduino Uno**  
+  Datasheet oficial:  
+  https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf
