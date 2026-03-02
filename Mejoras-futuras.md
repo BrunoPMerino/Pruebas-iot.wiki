@@ -1,10 +1,10 @@
-# 🔮 Mejoras Futuras
+# Mejoras Futuras
 
 Aunque el sistema cumple con los objetivos planteados dentro del alcance académico, existen múltiples oportunidades de mejora tanto a nivel técnico como funcional.
 
 ---
 
-## 1️⃣ Integración en PCB Personalizada
+## Integración en PCB Personalizada
 
 Actualmente el sistema está montado sobre protoboard.
 
@@ -19,7 +19,7 @@ Esto permitiría un sistema más compacto y estable para implementación real.
 
 ---
 
-## 2️⃣ Sistema de Alimentación Autónoma
+## Sistema de Alimentación Autónoma
 
 El prototipo depende de alimentación externa.
 
@@ -33,7 +33,7 @@ Esto permitiría monitoreo en exteriores o zonas sin acceso directo a red eléct
 
 ---
 
-## 3️⃣ Calibración Avanzada de Sensores
+## Calibración Avanzada de Sensores
 
 Especialmente para el MQ135:
 
@@ -45,7 +45,7 @@ Esto mejoraría la confiabilidad del índice compuesto.
 
 ---
 
-## 4️⃣ Registro y Almacenamiento de Datos
+## Registro y Almacenamiento de Datos
 
 Actualmente el sistema opera en tiempo real sin almacenamiento histórico.
 
@@ -57,7 +57,7 @@ Una mejora posible sería:
 
 ---
 
-## 5️⃣ Incorporación de Comunicación Remota
+## Incorporación de Comunicación Remota
 
 Aunque el reto prohíbe redes, en una aplicación real se podría:
 
@@ -69,7 +69,7 @@ Esto permitiría escalabilidad del sistema a nivel regional.
 
 ---
 
-## 6️⃣ Mejora del Modelo de Fusión
+## Mejora del Modelo de Fusión
 
 El modelo actual utiliza ponderaciones fijas.
 
@@ -83,7 +83,7 @@ Esto permitiría una evaluación ambiental más adaptativa.
 
 ---
 
-## 7️⃣ Aplicación en Entornos Reales
+## Aplicación en Entornos Reales
 
 El sistema podría adaptarse para:
 
