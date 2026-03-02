@@ -7,6 +7,18 @@ El sistema fue implementado utilizando un **Arduino Uno** como unidad central de
 El diseño se realizó sobre protoboard, priorizando simplicidad, organización del cableado y estabilidad eléctrica.
 
 ---
+## Esquematico / Diagrama
+![Diagrama UML Clases](https://raw.githubusercontent.com/BrunoPMerino/Pruebas-iot/main/Esquematico-prototipo.BMP)
+El cableado es el siguiente:
+
+- PMS5003: RX/TX + 5V/GND
+- MQ135: A0 + 5V/GND
+- BME280: SDA/SCL + 3.3/5V según módulo
+- LCD: SDA/SCL + dirección I2C
+- LED: pines PWM
+- Buzzer: pin digital
+
+---
 
 ## Microcontrolador: Arduino Uno
 
