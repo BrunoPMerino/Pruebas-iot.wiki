@@ -1,6 +1,6 @@
-# 💻 Diseño de Software
+# Diseño de Software
 
-## 1️⃣ Enfoque General
+## Enfoque General
 
 El software del sistema fue diseñado bajo una estructura modular, donde cada función cumple una responsabilidad específica: adquisición de datos, procesamiento, clasificación y control de actuadores.
 
@@ -8,7 +8,7 @@ El programa fue desarrollado en el entorno Arduino (C/C++) y organizado para man
 
 ---
 
-## 2️⃣ Estructura del Programa
+## Estructura del Programa
 
 El código se organiza en:
 
@@ -24,9 +24,11 @@ El código se organiza en:
 
 Esta organización facilita la lectura, mantenimiento y ampliación futura del sistema.
 
+![Diagrama UML de actividad](https://raw.githubusercontent.com/BrunoPMerino/Pruebas-iot/main/Diagrama-UML-de-actividad.png)
+
 ---
 
-## 3️⃣ Inicialización del Sistema (setup)
+## Inicialización del Sistema (setup)
 
 En la fase de inicialización se realizan las siguientes acciones:
 
@@ -41,7 +43,7 @@ En caso de error crítico (por ejemplo, sensor no detectado), el sistema detiene
 
 ---
 
-## 4️⃣ Lógica No Bloqueante
+## Lógica No Bloqueante
 
 El sistema utiliza temporización basada en `millis()` en lugar de múltiples `delay()`, lo que permite:
 
@@ -54,7 +56,7 @@ Este enfoque evita bloqueos y mejora la estabilidad general.
 
 ---
 
-## 5️⃣ Gestión de Sensores
+## Gestión de Sensores
 
 ### PMS5003
 - Lectura continua de datos.
@@ -73,7 +75,7 @@ Cada sensor es leído de forma independiente y sus valores son almacenados en va
 
 ---
 
-## 6️⃣ Cálculo del Estado del Aire
+## Cálculo del Estado del Aire
 
 El sistema integra las variables ambientales mediante una función que:
 
@@ -91,7 +93,7 @@ Este estado es utilizado por los módulos de actuación.
 
 ---
 
-## 7️⃣ Control de Actuadores
+## Control de Actuadores
 
 ### LED RGB
 Controlado mediante señales PWM para representar visualmente el nivel de riesgo.
@@ -111,7 +113,7 @@ La pantalla se limpia únicamente al cambiar de vista para evitar parpadeo.
 
 ---
 
-## 8️⃣ Manejo de Errores y Estabilidad
+## Manejo de Errores y Estabilidad
 
 El sistema incluye:
 
@@ -124,7 +126,7 @@ Estas medidas permiten mantener un funcionamiento consistente durante las prueba
 
 ---
 
-## 9️⃣ Justificación del Diseño de Software
+## Justificación del Diseño de Software
 
 El diseño fue planteado para:
 
