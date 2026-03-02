@@ -1,6 +1,6 @@
-# 📈 Análisis y Discusión
+# Análisis y Discusión
 
-## 1️⃣ Interpretación de Resultados
+## Interpretación de Resultados
 
 Los resultados experimentales muestran que el sistema responde de manera coherente ante variaciones reales en el entorno.
 
@@ -10,7 +10,7 @@ Esto confirma que el enfoque multivariable es más robusto que un sistema basado
 
 ---
 
-## 2️⃣ Comportamiento del Modelo de Fusión
+## Comportamiento del Modelo de Fusión
 
 Se observó que:
 
@@ -22,7 +22,7 @@ La ponderación utilizada cumple el objetivo de priorizar variables de mayor imp
 
 ---
 
-## 3️⃣ Precisión y Limitaciones de Sensores
+## Precisión y Limitaciones de Sensores
 
 ### PMS5003
 Presenta buena estabilidad y coherencia en lecturas de PM2.5, aunque depende de flujo de aire constante.
@@ -38,7 +38,7 @@ El desempeño general es adecuado para un prototipo académico, pero no sustituy
 
 ---
 
-## 4️⃣ Robustez del Sistema
+## Robustez del Sistema
 
 Desde el punto de vista de ingeniería:
 
@@ -51,7 +51,7 @@ No se detectaron fallas críticas durante pruebas controladas.
 
 ---
 
-## 5️⃣ Impacto del Diseño Bajo Restricciones
+## Impacto del Diseño Bajo Restricciones
 
 Las restricciones económicas y funcionales influyeron en:
 
@@ -63,7 +63,7 @@ A pesar de estas limitaciones, el sistema logra integrar múltiples variables y 
 
 ---
 
-## 6️⃣ Valor Ingenieril del Proyecto
+## Valor Ingenieril del Proyecto
 
 El proyecto trasciende un simple sistema de lectura de sensores al:
 
@@ -76,7 +76,7 @@ Esto evidencia un enfoque de ingeniería integral dentro del alcance académico 
 
 ---
 
-## 7️⃣ Discusión Final
+## Discusión Final
 
 El prototipo demuestra que es posible construir un sistema de monitoreo ambiental funcional, de bajo costo y con procesamiento local, utilizando plataformas accesibles como Arduino Uno.
 
