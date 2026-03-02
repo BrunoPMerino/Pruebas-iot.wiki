@@ -1,6 +1,6 @@
-# 🧪 Configuración Experimental y Resultados
+# Configuración Experimental y Resultados
 
-## 1️⃣ Objetivo de las Pruebas
+## Objetivo de las Pruebas
 
 Las pruebas experimentales tuvieron como propósito:
 
@@ -11,7 +11,7 @@ Las pruebas experimentales tuvieron como propósito:
 
 ---
 
-## 2️⃣ Entorno de Prueba
+## Entorno de Prueba
 
 Las pruebas se realizaron en un ambiente interior controlado, con las siguientes condiciones:
 
@@ -23,9 +23,9 @@ No se utilizó red externa ni almacenamiento en la nube, de acuerdo con las rest
 
 ---
 
-## 3️⃣ Pruebas por Variable
+## Pruebas por Variable
 
-### 🔹 Prueba de Material Particulado (PMS5003)
+### Prueba de Material Particulado (PMS5003)
 
 Se expuso el sensor a un aumento controlado de partículas en el aire.
 
@@ -37,7 +37,7 @@ Observaciones:
 
 ---
 
-### 🔹 Prueba de Gases (MQ135)
+### Prueba de Gases (MQ135)
 
 Se simuló presencia de gases mediante exposición breve a vapores de alcohol.
 
@@ -48,7 +48,7 @@ Observaciones:
 
 ---
 
-### 🔹 Prueba de Variables Ambientales (BME280)
+### Prueba de Variables Ambientales (BME280)
 
 Se verificó:
 
@@ -59,7 +59,7 @@ El sensor mostró lecturas consistentes y sin valores erráticos significativos.
 
 ---
 
-## 4️⃣ Validación del Modelo de Fusión
+## Validación del Modelo de Fusión
 
 Se realizaron escenarios combinados:
 
@@ -77,7 +77,7 @@ Esto confirma que el modelo no depende de una sola variable, sino del comportami
 
 ---
 
-## 5️⃣ Evaluación de Actuadores
+## Evaluación de Actuadores
 
 Se verificó que:
 
@@ -88,7 +88,7 @@ Se verificó que:
 
 ---
 
-## 6️⃣ Estabilidad del Sistema
+## Estabilidad del Sistema
 
 Durante pruebas prolongadas:
 
@@ -99,13 +99,13 @@ Durante pruebas prolongadas:
 
 ---
 
-## 7️⃣ Conclusiones Experimentales
+## Conclusiones Experimentales
 
 El sistema:
 
-✔ Responde a variaciones ambientales reales  
-✔ Integra múltiples variables correctamente  
-✔ Genera alertas coherentes con el nivel de riesgo  
-✔ Mantiene estabilidad operativa  
+- Responde a variaciones ambientales reales  
+- Integra múltiples variables correctamente  
+- Genera alertas coherentes con el nivel de riesgo  
+- Mantiene estabilidad operativa  
 
 Las pruebas demuestran que el prototipo cumple con el objetivo planteado dentro del alcance del reto académico.
