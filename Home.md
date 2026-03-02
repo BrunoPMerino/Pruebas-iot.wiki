@@ -1,4 +1,4 @@
-# 🌫️ Sistema IoT de Monitoreo de Calidad del Aire (Sabana Centro)
+# Sistema IoT de Monitoreo de Calidad del Aire (Sabana Centro)
 
 ## Resumen general
 
@@ -32,13 +32,13 @@ Diseñar e implementar un sistema embebido capaz de:
 
 ## Alcance del prototipo
 
-✅ El sistema:
+ El sistema:
 - Opera de manera local y continua.
 - Muestra variables y estado del aire en una pantalla LCD.
 - Indica el nivel de riesgo con LED RGB y buzzer.
 - Implementa un modelo de fusión para clasificar el estado del aire.
 
-🚫 El sistema **no** incluye (por restricción del reto y alcance):
+ El sistema **no** incluye (por restricción del reto y alcance):
 - Comunicación inalámbrica para alertas.
 - Alimentación por batería y gestión energética avanzada.
 
