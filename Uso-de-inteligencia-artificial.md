@@ -1,4 +1,4 @@
-# Declaración de Uso de Inteligencia Artificial
+
 
 ## Modelos utilizados
 - ChatGPT 5.2
